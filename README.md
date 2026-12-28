@@ -1,18 +1,18 @@
-![Shrey Kashyap | Product management, strategy and growth | Product-minded builder, MBA candidate | NIT Jamshedpur '25, Bengaluru](assets/hero-product.svg)
+![Shrey Kashyap | Product management, strategy and growth | Find problems worth solving | NIT Jamshedpur '25, MBA candidate, Bengaluru](assets/glass-hero.svg)
 
-From software engineering to product management. I bring an engineering perspective to **customer discovery, product strategy and execution**, with an MBA journey shaping how I think about business value.
+From engineering to product management. I connect **customer insight, business strategy and AI-assisted execution**.
 
 > By day, I prioritise problems. By evening, I prompt ChatGPT and Claude. By night, the backlog has somehow become a prototype.
 
 ## Selected products
 
-<a href="https://safeprice.retailops.workers.dev/"><img src="assets/card-safeprice.svg" alt="SafePrice — Live Shopify pricing risk checker. Prevent costly pricing mistakes." width="100%"></a>
+<a href="https://safeprice.retailops.workers.dev/"><img src="assets/glass-safeprice.svg" alt="SafePrice — live product. Protect Shopify margins by reviewing price changes before import." width="100%"></a>
 
 [Live product](https://safeprice.retailops.workers.dev/) · [Watch demo](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Roadmap](https://github.com/Shrey-Kashyap/SafePrice#product-roadmap)
 
-<p align="center">
-  <a href="https://github.com/Shrey-Kashyap/outcomeguard"><img src="assets/card-outcomeguard.svg" alt="OutcomeGuard — make missed business commitments visible. MVP." width="49%"></a>
-  <a href="https://github.com/Shrey-Kashyap/ReelForge"><img src="assets/card-reelforge.svg" alt="ReelForge — from idea to publish-ready short video. Early stage." width="49%"></a>
+<p align="left">
+  <a href="https://github.com/Shrey-Kashyap/outcomeguard"><img src="assets/glass-outcomeguard.svg" alt="OutcomeGuard — make missed business commitments visible. MVP." width="408"></a>
+  <a href="https://github.com/Shrey-Kashyap/ReelForge"><img src="assets/glass-reelforge.svg" alt="ReelForge — from idea to publish-ready short video. Early stage." width="408"></a>
 </p>
 
 [OutcomeGuard MVP](https://github.com/Shrey-Kashyap/outcomeguard/releases/tag/v0.1.0) · [ReelForge sample film](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4)
@@ -30,19 +30,14 @@ These are product hypotheses and proposed KPIs, not reported customer results. C
 
 </details>
 
-## Product management focus
-
-| Discovery & strategy | Growth & analytics |
-| :--- | :--- |
-| JTBD · User journeys · Market positioning | Activation · Retention · GTM · Experimentation |
-| **Prioritisation & delivery** | **AI-enabled product building** |
-| RICE · MVP scoping · PRDs · Roadmaps | Prompt engineering · Rapid prototyping · AI evaluation |
-
-### My approach
+## How I think about products
 
 **Discover → Prioritise → Deliver → Learn**
 
-Start with the customer problem. Make deliberate trade-offs. Ship a useful solution. Measure what changes.
+- **Discovery & strategy:** JTBD, customer journeys, market positioning
+- **Delivery:** RICE, MVPs, PRDs, roadmap decisions
+- **Growth:** GTM, activation, retention, experimentation
+- **AI-enabled building:** Prompt engineering, rapid prototyping, AI evaluation
 
 <details>
 <summary>More about my product interests</summary>
