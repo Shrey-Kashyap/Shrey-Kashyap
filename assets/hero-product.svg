@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title"><title id="title">Shrey Kashyap — Product management, strategy and growth</title><g font-family="Arial,Helvetica,sans-serif">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15282A"/><stop offset="1" stop-color="#263D3A"/></linearGradient><clipPath id="h"><rect width="1200" height="244" rx="22"/></clipPath></defs>
+<g clip-path="url(#h)"><rect width="1200" height="244" fill="url(#bg)"/>
+<circle cx="1112" cy="122" r="171" fill="none" stroke="#9CBFB0" stroke-opacity=".17" stroke-width="2"/><circle cx="1112" cy="122" r="122" fill="none" stroke="#9CBFB0" stroke-opacity=".30" stroke-width="2"/>
+<path d="M990 122H1112V0M1112 122H1234M1112 122V244" fill="none" stroke="#9CBFB0" stroke-opacity=".25"/>
+<circle cx="1112" cy="122" r="12" fill="#D6F3B5"><animate attributeName="r" values="8;12;10" dur=".85s" fill="freeze"/></circle>
+<text x="52" y="57" font-size="18" letter-spacing="2" font-weight="700" fill="#C8E7B3">PRODUCT MANAGEMENT · STRATEGY · GROWTH</text>
+<text x="49" y="130" font-size="64" letter-spacing="-2" font-weight="700" fill="#FAFBF6">Shrey Kashyap</text>
+<text x="53" y="179" font-size="29" fill="#DCE7DB">Product-minded builder. MBA candidate.</text>
+<text x="53" y="216" font-size="20" fill="#B9CABA">NIT Jamshedpur ’25 · Bengaluru</text></g></g></svg>
