@@ -1,64 +1,76 @@
-![Shrey Kashyap — software engineer and independent product builder](assets/profile-banner.svg)
+![Shrey Kashyap — product-minded builder focused on product management, strategy and growth](assets/profile-banner.svg)
 
-I'm a software engineer based in Bengaluru, working at the intersection of enterprise application development, automation and product engineering. I build tools that turn operational problems into practical, testable software.
+I am a product-minded builder transitioning from software engineering into **product management**. I'm fascinated by why people adopt products, what makes a workflow feel effortless, and how a promising idea becomes a sustainable business.
 
-**B.Tech, NIT Jamshedpur (2025)** · **MBA candidate**
+My engineering background helps me understand feasibility and trade-offs; my MBA journey helps me think in terms of market opportunity, customer value and business outcomes. I enjoy working where these perspectives meet.
 
-## Selected work
+**NIT Jamshedpur '25** · **MBA candidate** · Bengaluru, India
 
-### [SafePrice](https://github.com/Shrey-Kashyap/SafePrice)
+> By day, I prioritise problems. By evening, I prompt ChatGPT and Claude. By night, the backlog has somehow become a prototype.
+>
+> Skills include prompt engineering, stakeholder management, and convincing my two AI colleagues that "one last iteration" really means one last iteration. (It rarely does.)
 
-**A pre-import safety layer for Shopify pricing operations.**
+## Product portfolio
 
-Helps merchants compare supplier price lists with existing catalogues, identify risky SKU-level changes, and prepare reviewed update and rollback files. Spreadsheet processing takes place in the browser.
+I use these projects to explore the full product lifecycle, from identifying an underserved problem to designing an MVP, shaping a roadmap and learning what to improve next.
 
-`Retail operations` · `JavaScript` · `Cloudflare`
+### [SafePrice](https://github.com/Shrey-Kashyap/SafePrice) | Retail operations & pricing intelligence
 
-[Live application](https://safeprice.retailops.workers.dev/) · [Product demo](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Repository](https://github.com/Shrey-Kashyap/SafePrice)
+**How might we help Shopify merchants avoid costly pricing mistakes before they go live?**
 
-### [OutcomeGuard](https://github.com/Shrey-Kashyap/outcomeguard)
+- **Problem:** Merchants and retail operations teams often reconcile supplier spreadsheets with product catalogues manually. An incorrect price or SKU mapping can create avoidable financial exposure.
+- **Product approach:** A guided upload, map, review and export workflow that highlights risky changes and prepares update and rollback files. The emphasis is on informed decisions, not blind automation.
+- **Product thinking:** Workflow discovery, risk reduction, onboarding, trust, self-service adoption, positioning, SEO and go-to-market experimentation.
+- **What I'd measure:** Time to complete the first price check, first-run completion rate, risky changes identified and repeat usage. These are proposed success measures, not reported customer results.
 
-**Business-outcome monitoring for event-driven applications.**
+[Explore the live product](https://safeprice.retailops.workers.dev/) · [Product walkthrough](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Roadmap](https://github.com/Shrey-Kashyap/SafePrice#product-roadmap)
 
-A runnable MVP that correlates application events, evaluates business commitments against deadlines, and retains evidence for investigation and recovery verification.
+### [OutcomeGuard](https://github.com/Shrey-Kashyap/outcomeguard) | Business outcomes & operational intelligence
 
-`ASP.NET Core` · `React` · `TypeScript` · `SQLite`
+**How might we make missed business commitments visible before they become costly operational failures?**
 
-[Download release](https://github.com/Shrey-Kashyap/outcomeguard/releases/tag/v0.1.0) · [Repository](https://github.com/Shrey-Kashyap/outcomeguard)
+- **Problem:** An application can appear healthy while an important customer or business outcome never happens.
+- **Product approach:** Define expected outcomes, surface missed commitments, investigate their impact and verify recovery through evidence.
+- **Product thinking:** Outcome-based product design, problem framing across teams, value proposition, prioritisation and translating operational pain into a usable workflow.
+- **What I'd measure:** Time to identify missed outcomes, time to verify resolution and incident coverage. The current product is an MVP using synthetic demo scenarios.
 
-### [ReelForge](https://github.com/Shrey-Kashyap/ReelForge)
+[Explore the product](https://github.com/Shrey-Kashyap/outcomeguard) · [Try the MVP](https://github.com/Shrey-Kashyap/outcomeguard/releases/tag/v0.1.0)
 
-**A local-first vertical video production studio.**
+### [ReelForge](https://github.com/Shrey-Kashyap/ReelForge) | Creator productivity & AI-assisted content
 
-An early-stage pipeline for storyboards, narration, captions and video rendering, with a review workflow before publication.
+**How might we make high-quality short-form content easier to create without sacrificing editorial control?**
 
-`Python` · `TypeScript` · `FFmpeg`
+- **Problem:** Independent creators face repetitive work across scripting, narration, editing, quality checks and publishing.
+- **Product approach:** Bring those stages into a single studio with an explicit human review step before publication.
+- **Product thinking:** User journey design, creator workflow automation, cost-sensitive product development, quality versus speed trade-offs and iterative MVP refinement.
+- **What I'd measure:** Time to first usable video, revision count, output quality and the proportion of drafts approved for publication. The studio is at an early development stage.
 
-[Sample film](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4) · [Repository](https://github.com/Shrey-Kashyap/ReelForge)
+[Explore the product](https://github.com/Shrey-Kashyap/ReelForge) · [Sample film](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4)
 
-## Engineering toolkit
+## Product management focus
 
-| Area | Tools and technologies |
+| Discipline | How I approach it |
 | :--- | :--- |
-| Backend & APIs | C#, .NET, ASP.NET Core, REST, SQL Server |
-| Frontend | TypeScript, JavaScript, Angular, React |
-| Data & automation | Python, SQL, SQLite, event-driven workflows |
-| Cloud & delivery | Azure, Cloudflare, Docker, GitHub Actions, CI/CD |
-| Engineering practice | Automated testing, API validation, incremental modernization, release verification |
+| Product discovery | Jobs to be Done, problem statements, personas and customer journey mapping. Treat assumptions as hypotheses until validated. |
+| Product strategy | Market segmentation, competitive positioning, value propositions, differentiation and business models. |
+| Prioritisation & roadmapping | RICE, MoSCoW, impact versus effort, opportunity cost and sequencing by customer value. |
+| User experience | Reduce cognitive load, improve discoverability and design around the user's next meaningful action. |
+| Product delivery | PRDs, user stories, acceptance criteria, MVP scoping, release readiness and cross-functional collaboration. |
+| Growth & go-to-market | Activation, retention, funnel analysis, organic discovery, messaging and experimentation. |
+| Product analytics | Define the outcome first; identify leading and lagging indicators, then measure what actually changes. |
+| AI-enabled product development | Prompt design, context building, rapid prototyping, AI-assisted research and critical evaluation of outputs. |
 
-## What I care about
+## My product principles
 
-- **Product engineering:** understanding the user's workflow before designing a solution.
-- **Reliability:** making failure modes visible, testing edge cases and designing safe recovery paths.
-- **Practical automation:** reducing repetitive work without sacrificing human review or control.
-- **Open source:** learning from existing projects and contributing useful, maintainable improvements.
+- Start with the problem, not the feature.
+- Simplicity is a product decision, not merely a design preference.
+- A roadmap is a set of bets, not a collection of promises.
+- Shipping is not success; adoption and meaningful outcomes matter more.
+- AI can accelerate execution, but judgment, customer understanding and accountability remain human.
 
-<details>
-<summary>Earlier explorations in machine learning and data analysis</summary>
+## What I'm exploring next
 
-- [Machine learning project](https://github.com/Shrey-Kashyap/MLProject)
-- [Exploratory data analysis](https://github.com/Shrey-Kashyap/Exploratory-Data-Analysis)
-- [Customer churn analysis](https://github.com/Shrey-Kashyap/Customer-churn-analysis)
-- [Movie recommendation system](https://github.com/Shrey-Kashyap/Recommendation-system-movie)
+Product management, AI-native products, SaaS business models, product growth, business strategy and the intersection of technology, economics and human behaviour.
 
-</details>
+I'm especially interested in opportunities where I can bring an engineering perspective to product discovery, strategy and execution.
+
