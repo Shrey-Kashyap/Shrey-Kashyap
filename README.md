@@ -1,76 +1,52 @@
-![Shrey Kashyap — product-minded builder focused on product management, strategy and growth](assets/profile-banner.svg)
+![Shrey Kashyap | Product management, strategy and growth | Product-minded builder, MBA candidate | NIT Jamshedpur '25, Bengaluru](assets/hero-product.svg)
 
-I am a product-minded builder transitioning from software engineering into **product management**. I'm fascinated by why people adopt products, what makes a workflow feel effortless, and how a promising idea becomes a sustainable business.
-
-My engineering background helps me understand feasibility and trade-offs; my MBA journey helps me think in terms of market opportunity, customer value and business outcomes. I enjoy working where these perspectives meet.
-
-**NIT Jamshedpur '25** · **MBA candidate** · Bengaluru, India
+From software engineering to product management. I bring an engineering perspective to **customer discovery, product strategy and execution**, with an MBA journey shaping how I think about business value.
 
 > By day, I prioritise problems. By evening, I prompt ChatGPT and Claude. By night, the backlog has somehow become a prototype.
->
-> Skills include prompt engineering, stakeholder management, and convincing my two AI colleagues that "one last iteration" really means one last iteration. (It rarely does.)
 
-## Product portfolio
+## Selected products
 
-I use these projects to explore the full product lifecycle, from identifying an underserved problem to designing an MVP, shaping a roadmap and learning what to improve next.
+<a href="https://safeprice.retailops.workers.dev/"><img src="assets/card-safeprice.svg" alt="SafePrice — Live Shopify pricing risk checker. Prevent costly pricing mistakes." width="100%"></a>
 
-### [SafePrice](https://github.com/Shrey-Kashyap/SafePrice) | Retail operations & pricing intelligence
+[Live product](https://safeprice.retailops.workers.dev/) · [Watch demo](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Roadmap](https://github.com/Shrey-Kashyap/SafePrice#product-roadmap)
 
-**How might we help Shopify merchants avoid costly pricing mistakes before they go live?**
+<p align="center">
+  <a href="https://github.com/Shrey-Kashyap/outcomeguard"><img src="assets/card-outcomeguard.svg" alt="OutcomeGuard — make missed business commitments visible. MVP." width="49%"></a>
+  <a href="https://github.com/Shrey-Kashyap/ReelForge"><img src="assets/card-reelforge.svg" alt="ReelForge — from idea to publish-ready short video. Early stage." width="49%"></a>
+</p>
 
-- **Problem:** Merchants and retail operations teams often reconcile supplier spreadsheets with product catalogues manually. An incorrect price or SKU mapping can create avoidable financial exposure.
-- **Product approach:** A guided upload, map, review and export workflow that highlights risky changes and prepares update and rollback files. The emphasis is on informed decisions, not blind automation.
-- **Product thinking:** Workflow discovery, risk reduction, onboarding, trust, self-service adoption, positioning, SEO and go-to-market experimentation.
-- **What I'd measure:** Time to complete the first price check, first-run completion rate, risky changes identified and repeat usage. These are proposed success measures, not reported customer results.
+[OutcomeGuard MVP](https://github.com/Shrey-Kashyap/outcomeguard/releases/tag/v0.1.0) · [ReelForge sample film](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4)
 
-[Explore the live product](https://safeprice.retailops.workers.dev/) · [Product walkthrough](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Roadmap](https://github.com/Shrey-Kashyap/SafePrice#product-roadmap)
+<details>
+<summary><strong>Product case notes &amp; success hypotheses</strong></summary>
 
-### [OutcomeGuard](https://github.com/Shrey-Kashyap/outcomeguard) | Business outcomes & operational intelligence
+| Product | Problem & approach | Proposed measures |
+| :--- | :--- | :--- |
+| [SafePrice](https://github.com/Shrey-Kashyap/SafePrice) | Manual supplier reconciliation creates pricing risk; guided review and rollback reduce uncertainty. | First-run completion, time to first check, risky changes found, repeat use |
+| [OutcomeGuard](https://github.com/Shrey-Kashyap/outcomeguard) | Healthy systems can miss business outcomes; event-correlated evidence makes failures visible. | Detection time, verification time, incident coverage |
+| [ReelForge](https://github.com/Shrey-Kashyap/ReelForge) | Short-form content production is fragmented; a single workflow supports creation and editorial review. | Time to first usable video, revision count, approval rate |
 
-**How might we make missed business commitments visible before they become costly operational failures?**
+These are product hypotheses and proposed KPIs, not reported customer results. Card illustrations are conceptual; the linked demos show the actual products.
 
-- **Problem:** An application can appear healthy while an important customer or business outcome never happens.
-- **Product approach:** Define expected outcomes, surface missed commitments, investigate their impact and verify recovery through evidence.
-- **Product thinking:** Outcome-based product design, problem framing across teams, value proposition, prioritisation and translating operational pain into a usable workflow.
-- **What I'd measure:** Time to identify missed outcomes, time to verify resolution and incident coverage. The current product is an MVP using synthetic demo scenarios.
-
-[Explore the product](https://github.com/Shrey-Kashyap/outcomeguard) · [Try the MVP](https://github.com/Shrey-Kashyap/outcomeguard/releases/tag/v0.1.0)
-
-### [ReelForge](https://github.com/Shrey-Kashyap/ReelForge) | Creator productivity & AI-assisted content
-
-**How might we make high-quality short-form content easier to create without sacrificing editorial control?**
-
-- **Problem:** Independent creators face repetitive work across scripting, narration, editing, quality checks and publishing.
-- **Product approach:** Bring those stages into a single studio with an explicit human review step before publication.
-- **Product thinking:** User journey design, creator workflow automation, cost-sensitive product development, quality versus speed trade-offs and iterative MVP refinement.
-- **What I'd measure:** Time to first usable video, revision count, output quality and the proportion of drafts approved for publication. The studio is at an early development stage.
-
-[Explore the product](https://github.com/Shrey-Kashyap/ReelForge) · [Sample film](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4)
+</details>
 
 ## Product management focus
 
-| Discipline | How I approach it |
+| Discovery & strategy | Growth & analytics |
 | :--- | :--- |
-| Product discovery | Jobs to be Done, problem statements, personas and customer journey mapping. Treat assumptions as hypotheses until validated. |
-| Product strategy | Market segmentation, competitive positioning, value propositions, differentiation and business models. |
-| Prioritisation & roadmapping | RICE, MoSCoW, impact versus effort, opportunity cost and sequencing by customer value. |
-| User experience | Reduce cognitive load, improve discoverability and design around the user's next meaningful action. |
-| Product delivery | PRDs, user stories, acceptance criteria, MVP scoping, release readiness and cross-functional collaboration. |
-| Growth & go-to-market | Activation, retention, funnel analysis, organic discovery, messaging and experimentation. |
-| Product analytics | Define the outcome first; identify leading and lagging indicators, then measure what actually changes. |
-| AI-enabled product development | Prompt design, context building, rapid prototyping, AI-assisted research and critical evaluation of outputs. |
+| JTBD · User journeys · Market positioning | Activation · Retention · GTM · Experimentation |
+| **Prioritisation & delivery** | **AI-enabled product building** |
+| RICE · MVP scoping · PRDs · Roadmaps | Prompt engineering · Rapid prototyping · AI evaluation |
 
-## My product principles
+### My approach
 
-- Start with the problem, not the feature.
-- Simplicity is a product decision, not merely a design preference.
-- A roadmap is a set of bets, not a collection of promises.
-- Shipping is not success; adoption and meaningful outcomes matter more.
-- AI can accelerate execution, but judgment, customer understanding and accountability remain human.
+**Discover → Prioritise → Deliver → Learn**
 
-## What I'm exploring next
+Start with the customer problem. Make deliberate trade-offs. Ship a useful solution. Measure what changes.
 
-Product management, AI-native products, SaaS business models, product growth, business strategy and the intersection of technology, economics and human behaviour.
+<details>
+<summary>More about my product interests</summary>
 
-I'm especially interested in opportunities where I can bring an engineering perspective to product discovery, strategy and execution.
+I'm exploring AI-native products, SaaS business models, product-led growth and the intersection of technology, economics and human behaviour. I want to build products that are valuable to users, viable for businesses and feasible to deliver.
 
+</details>
