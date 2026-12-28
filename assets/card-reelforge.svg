@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="335" viewBox="0 0 590 335" role="img" aria-labelledby="title"><title id="title">ReelForge — from idea to publish-ready short video. Early-stage product.</title><g font-family="Arial,Helvetica,sans-serif">
+<rect x="1" y="1" width="588" height="333" rx="20" fill="#F9EFE9" stroke="#E8D6CC" stroke-width="2"/>
+<text x="28" y="41" font-size="19" font-weight="700" letter-spacing=".8" fill="#996247">CREATOR PRODUCTIVITY</text>
+<text x="26" y="94" font-size="45" font-weight="700" letter-spacing="-1.5" fill="#58392C">ReelForge</text>
+<text x="28" y="136" font-size="27" fill="#674637">From an idea to a</text><text x="28" y="169" font-size="27" fill="#674637">publish-ready short video.</text>
+<g transform="translate(29,194)">
+<rect width="150" height="68" rx="9" fill="#E8CFC0"/><path d="M15 19H85M15 33H109M15 47H65" fill="none" stroke="#A46F57" stroke-width="5" stroke-linecap="round"/>
+<path d="M162 34H185L177 26M185 34L177 42" fill="none" stroke="#BA9684" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="200" width="130" height="68" rx="9" fill="#CB9279"/><g fill="#FDF5EF"><rect x="216" y="27" width="6" height="15" rx="3"/><rect x="228" y="20" width="6" height="29" rx="3"/><rect x="240" y="12" width="6" height="44" rx="3"/><rect x="252" y="17" width="6" height="34" rx="3"/><rect x="264" y="26" width="6" height="16" rx="3"/><rect x="276" y="20" width="6" height="29" rx="3"/><rect x="288" y="14" width="6" height="40" rx="3"/><rect x="300" y="27" width="6" height="15" rx="3"/></g>
+<path d="M342 34H365L357 26M365 34L357 42" fill="none" stroke="#BA9684" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="380" width="145" height="68" rx="9" fill="#87563F"/><circle cx="452" cy="34" r="23" fill="#F9EFE9"><animate attributeName="r" from="18" to="23" dur=".7s" fill="freeze"/></circle><path d="M447 23L463 34L447 45Z" fill="#87563F"/>
+</g><rect x="28" y="286" width="157" height="30" rx="15" fill="#EEDACD"/><text x="106" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#80543E">Early stage</text></g></svg>
