@@ -1,47 +1,50 @@
-![Shrey Kashyap | Product management, strategy and growth | Find problems worth solving | NIT Jamshedpur '25, MBA candidate, Bengaluru](assets/glass-hero.svg)
+# Shrey Kashyap
 
-From engineering to product management. I connect **customer insight, business strategy and AI-assisted execution**.
+I’m a software engineer at Fastenal India in Bengaluru. I started in QA, and I’m still drawn to the mistakes that slip through a perfectly working system.
 
-> By day, I prioritise problems. By evening, I prompt ChatGPT and Claude. By night, the backlog has somehow become a prototype.
+**Product management & engineering** · NIT Jamshedpur ’25 · MBA candidate
 
-## Selected products
+## The misplaced decimal
 
-<a href="https://safeprice.retailops.workers.dev/"><img src="assets/glass-safeprice.svg" alt="SafePrice — live product. Protect Shopify margins by reviewing price changes before import." width="100%"></a>
+A jacket sells for **\$129.00**. The supplier’s spreadsheet says **\$12.90**. The SKU matches. The price is a valid number. Should the store accept the change?
 
-[Live product](https://safeprice.retailops.workers.dev/) · [Watch demo](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Roadmap](https://github.com/Shrey-Kashyap/SafePrice#product-roadmap)
+I built [SafePrice](https://github.com/Shrey-Kashyap/SafePrice) to give Shopify merchants a chance to catch mistakes like this before importing a file. A 90% discount could be a typo or a clearance sale. That’s why the merchant gets the final call.
 
-<p align="left">
-  <a href="https://github.com/Shrey-Kashyap/outcomeguard"><img src="assets/glass-outcomeguard.svg" alt="OutcomeGuard — make missed business commitments visible. MVP." width="408"></a>
-  <a href="https://github.com/Shrey-Kashyap/ReelForge"><img src="assets/glass-reelforge.svg" alt="ReelForge — from idea to publish-ready short video. Early stage." width="408"></a>
-</p>
-
-[OutcomeGuard MVP](https://github.com/Shrey-Kashyap/outcomeguard/releases/tag/v0.1.0) · [ReelForge sample film](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4)
+**[Try SafePrice](https://safeprice.retailops.workers.dev/)** · [Watch the walkthrough](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/demo.mp4) · [Read the code](https://github.com/Shrey-Kashyap/SafePrice/tree/main/src/app)
 
 <details>
-<summary><strong>Product case notes &amp; success hypotheses</strong></summary>
+<summary><strong>Why do four approved changes produce five rows?</strong></summary>
 
-| Product | Problem & approach | Proposed measures |
-| :--- | :--- | :--- |
-| [SafePrice](https://github.com/Shrey-Kashyap/SafePrice) | Manual supplier reconciliation creates pricing risk; guided review and rollback reduce uncertainty. | First-run completion, time to first check, risky changes found, repeat use |
-| [OutcomeGuard](https://github.com/Shrey-Kashyap/outcomeguard) | Healthy systems can miss business outcomes; event-correlated evidence makes failures visible. | Detection time, verification time, incident coverage |
-| [ReelForge](https://github.com/Shrey-Kashyap/ReelForge) | Short-form content production is fragmented; a single workflow supports creation and editorial review. | Time to first usable video, revision count, approval rate |
+In the [sample catalogue](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/01-northline-shopify-catalogue.csv), the jacket comes in two sizes. The merchant approves the medium at \$135 and leaves the small at \$129. SafePrice includes both sizes in the export so the small keeps its original price.
 
-These are product hypotheses and proposed KPIs, not reported customer results. Card illustrations are conceptual; the linked demos show the actual products.
+That fifth row matters. If the preview just said “5 updates,” the merchant would have good reason to wonder which extra price they’d approved.
+
+[Follow the example step by step](https://github.com/Shrey-Kashyap/SafePrice/blob/main/docs/demo/transcript.md)
 
 </details>
 
-## How I think about products
+## Other things I’ve built
 
-**Discover → Prioritise → Deliver → Learn**
+### [OutcomeGuard](https://github.com/Shrey-Kashyap/outcomeguard)
 
-- **Discovery & strategy:** JTBD, customer journeys, market positioning
-- **Delivery:** RICE, MVPs, PRDs, roadmap decisions
-- **Growth:** GTM, activation, retention, experimentation
-- **AI-enabled building:** Prompt engineering, rapid prototyping, AI evaluation
+An employee leaves. The offboarding request succeeds. Fifteen minutes later, can they still sign in?
 
-<details>
-<summary>More about my product interests</summary>
+I used ASP.NET Core and SQLite to track the events that answer that question. An incident stays open until there’s evidence that access was revoked.
 
-I'm exploring AI-native products, SaaS business models, product-led growth and the intersection of technology, economics and human behaviour. I want to build products that are valuable to users, viable for businesses and feasible to deliver.
+[Product brief](https://github.com/Shrey-Kashyap/outcomeguard/blob/main/docs/product.md) · [Architecture decisions](https://github.com/Shrey-Kashyap/outcomeguard/blob/main/docs/architecture.md)
 
-</details>
+### [ReelForge](https://github.com/Shrey-Kashyap/ReelForge)
+
+I wanted to automate the repetitive parts of making a short film and still have a say in the final cut. A Python pipeline turns a script into narrated scenes and renders an MP4 for review before scheduling.
+
+[Watch *Signal*](https://github.com/Shrey-Kashyap/ReelForge/blob/main/apps/web/public/signal.mp4) · [Run the pipeline](https://github.com/Shrey-Kashyap/ReelForge/blob/main/docs/how-to-use.md)
+
+### [Asterwind](https://github.com/Shrey-Kashyap/Asterwind)
+
+A quiet browser game about guiding an ember through the sky. I wanted a missed ring to feel recoverable. It costs one of three sparks, and the ring comes back around.
+
+[Play in your browser](https://shrey-kashyap.github.io/Asterwind/)
+
+---
+
+[Recent merged pull requests](https://github.com/search?q=author%3AShrey-Kashyap+is%3Apr+is%3Amerged+is%3Apublic+sort%3Aupdated-desc&type=pullrequests) · [All repositories](https://github.com/Shrey-Kashyap?tab=repositories)
